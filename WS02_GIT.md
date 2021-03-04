@@ -1,5 +1,9 @@
+
+
 ## 01_Befehle
 [Git-Befehle](https://pages.cms.hu-berlin.de/cms-webtech/gitlab-documentation/docs/git-befehle/)
+
+![Workflow](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 
 ### git pull
 Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repository oder lokalen Zweig.
@@ -15,8 +19,6 @@ https://www.atlassian.com/de/git/tutorials/saving-changes/git-commit
 ### git push
 
 Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf das Remote-Repository hochgeladen.
-
-![Workflow](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 
 
 ### git status
