@@ -14,5 +14,5 @@ Mit dem Befehl "git commit" erfasst du einen Snapshot der aktuell bereitgestellt
 
 https://www.atlassian.com/de/git/tutorials/saving-changes/git-commit
 
-git status
+### git status
 Der Befehl "git status" gibt den Status des Arbeitsverzeichnisses und der Staging-Umgebung zurück.
