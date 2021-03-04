@@ -2,7 +2,7 @@
 
 <table>
 <tr><th>Befehl </th><th>English </th><th>Funktion </th><th>Beispiel</th></tr>
-<tr><td>bla</td><td>blubb</td><td>bla</td></tr>
+<tr><td>bla</td><td>blubb</td><td>bla</td><td>blubb</td></tr>
 </table>
 
 
