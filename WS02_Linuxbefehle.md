@@ -17,4 +17,4 @@
 | touch  |                                          | Der Kommandozeilenbefehl touch wird verwendet, um Zugriffs- und Änderungs-Zeitstempel von Dateien zu verändern. Wird touch auf eine nicht-existente Datei angewendet, wird diese automatisch angelegt. Der Befehl eignet sich daher auch dazu, leere Dateien zu erstellen.                                                                                                                                                         | Um beispielsweise eine Datei mit dem Namen „newfile“ zu erstellen, müssen Sie lediglich den folgenden Touch-Befehl ausführen: touch newfile<br> |
 
 ### Tipp: Online Tabelle erstellen
-[Tool](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/)
+[Convert Spreadsheet to Markdown](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/)
