@@ -2,14 +2,14 @@
 
 <table>
 <tr><th>Befehl </th><th>English </th><th>Funktion </th><th>Beispiel</th></tr>
-<tr><td>bla</td><td>blubb</td><td>bla</td><td>blubb</td></tr>
+<tr><td>cd</td><td>Change directory</td><td>bla</td><td>Ordner wechseln</td></tr>
 </table>
 
 
 
 
 | Befehl | English 	Funktion	Beispiel
-cd	Change directory	Ordner wechseln	cd 
+		cd 
 cd ..		Ordner nach oben	
 mkdir	Make directory	Ordner erstellen	
 rm	Remove	File oder Ordner löschen	rm 40_Exercises
