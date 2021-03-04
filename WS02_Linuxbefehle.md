@@ -2,7 +2,7 @@
 
 <table>
 <tr><th>Befehl </th><th>English </th><th>Funktion </th><th>Beispiel</th></tr>
-<tr><td>cd</td><td>Change directory</td><td>bla</td><td>Ordner wechseln</td></tr>
+<tr><td>cd</td><td>Change directory</td><td>-</td><td>Ordner wechseln</td></tr>
 </table>
 
 
