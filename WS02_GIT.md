@@ -6,3 +6,5 @@ Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repositor
 
 
 ### git push
+
+![Workflow](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
