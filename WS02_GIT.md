@@ -5,8 +5,11 @@
 
 ![Workflow](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 
+### git clone Repository-Path
+Erstellt das Repository lokal. Muss nur einmalig ausgeführt werden.
+
 ### git pull
-Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repository oder lokalen Zweig.
+Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repository oder lokalen Zweig. Es muss immer wieder durchgeführt werden.
 
 ### git add Filename
 Fügt das File zur Staging Area hinzu.
@@ -17,8 +20,7 @@ Mit dem Befehl "git commit" erfasst du einen Snapshot der aktuell bereitgestellt
 https://www.atlassian.com/de/git/tutorials/saving-changes/git-commit
 
 ### git push
-
-Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf das Remote-Repository hochgeladen. Bisher ist alles nur im lokalen Repository.
+Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf das Remote-Repository hochgeladen. Ab hier ist es auf dem Server, nicht nur im lokalen Repository.
 
 
 ### git status
