@@ -13,3 +13,6 @@ Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repositor
 Mit dem Befehl "git commit" erfasst du einen Snapshot der aktuell bereitgestellten Änderungen des Projekts. Committete Snapshots gelten als "sichere" Versionen eines Projekts – Git nimmt an ihnen nur auf explizite Anweisung hin Änderungen vor. Vor dem Ausführen von git commit wird der Befehl "git add" eingesetzt, um Änderungen, die in einem Commit gespeichert werden sollen, in das Projekt zu befördern oder zu "stagen".
 
 https://www.atlassian.com/de/git/tutorials/saving-changes/git-commit
+
+git status
+Der Befehl "git status" gibt den Status des Arbeitsverzeichnisses und der Staging-Umgebung zurück.
