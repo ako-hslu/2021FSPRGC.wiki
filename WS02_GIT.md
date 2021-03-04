@@ -19,4 +19,11 @@ Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf da
 
 
 ### git status
-Der Befehl "git status" gibt den Status des Arbeitsverzeichnisses und der Staging-Umgebung zurück.
+
+Der Befehl git status gibt nur Informationen aus, er ändert keine Übertragungen oder Änderungen im lokalen Repository.
+- Gibt es geänderte Dateien im aktuellen Verzeichnis, die noch nicht übertragen wurden
+- Sind geänderte Dateien ausgelagert oder nicht
+- Wenn der aktuelle lokale Zweig mit einem entfernten Zweig verknüpft ist, zeigt  git status , ob der lokale Zweig hinter oder vor einem Commit liegt
+- Bei Zusammenführungskonflikten zeigt git status genau an, welche Dateien die Quelle des Konflikts sind
+
+https://github.com/git-guides/git-status
