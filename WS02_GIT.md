@@ -18,7 +18,7 @@ https://www.atlassian.com/de/git/tutorials/saving-changes/git-commit
 
 ### git push
 
-Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf das Remote-Repository hochgeladen.
+Mit dem Befehl "git push" wird der aktuelle Commit vom lokalen Repository auf das Remote-Repository hochgeladen. Bisher ist alles nur im lokalen Repository.
 
 
 ### git status
@@ -28,5 +28,6 @@ Der Befehl git status gibt nur Informationen aus, er ändert keine Übertragunge
 - Sind geänderte Dateien ausgelagert oder nicht
 - Wenn der aktuelle lokale Zweig mit einem entfernten Zweig verknüpft ist, zeigt  git status , ob der lokale Zweig hinter oder vor einem Commit liegt
 - Bei Zusammenführungskonflikten zeigt git status genau an, welche Dateien die Quelle des Konflikts sind
+- "nothing to commit" heisst, dass alles schon im commit ist, NICHT dass nichts commited ist.
 
 https://github.com/git-guides/git-status
