@@ -1,6 +1,14 @@
 ## Linuxbefehle
 
-Befehl	English	Funktion	Beispiel
+<table>
+<tr><th>Befehl </th><th>English </th><th>Funktion </th><th>Beispiel</th></tr>
+<tr><td>bla</td><td>blubb</td><td>bla</td></tr>
+</table>
+
+
+
+
+| Befehl | English 	Funktion	Beispiel
 cd	Change directory	Ordner wechseln	cd 
 cd ..		Ordner nach oben	
 mkdir	Make directory	Ordner erstellen	
