@@ -12,7 +12,7 @@ Erstellt das Repository lokal. Muss nur einmalig ausgeführt werden.
 Holt die Daten aus dem Server-Repository und integriert sie in lokalem Repository oder lokalen Zweig. Es muss immer wieder durchgeführt werden.
 
 ### git add Filename
-Fügt das File zur Staging Area hinzu. mit -A anstatt Filename werden alle neuen und geänderten Dateien des Repos dazugefügt
+Fügt das File zur Staging Area hinzu. Mit -A anstatt Filename werden alle neuen und geänderten Dateien des Repos dazugefügt.
 
 ### git commit -m Kommentar
 Mit dem Befehl "git commit" erfasst du einen Snapshot der aktuell bereitgestellten Änderungen des Projekts. Committete Snapshots gelten als "sichere" Versionen eines Projekts – Git nimmt an ihnen nur auf explizite Anweisung hin Änderungen vor. Vor dem Ausführen von git commit wird der Befehl "git add" eingesetzt, um Änderungen, die in einem Commit gespeichert werden sollen, in das Projekt zu befördern oder zu "stagen".
