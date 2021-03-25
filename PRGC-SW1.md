@@ -1,1 +1,0 @@
-Einführung programmieren in C
