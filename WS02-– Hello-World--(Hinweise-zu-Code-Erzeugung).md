@@ -8,7 +8,7 @@ Import vs include: Import fügt den bereits kompilierten Code ein, Include fügt
 Ohne Quelle --> Eigenüberlegung: Wird der Code kompiliert, holt sich der Compiler das angegebene Header Dokument (in unserem Fall <stdio.h>) und kompiliert es zusammen mit dem restlichen Code gleich mit.
 
 ## Präprozessor
-'#' im Code sind Anweisungen für den sogenannten Präprozessor. Dieses Programm durchläuft den Code bevor er überhaupt kompiliert wird. So können z.B. Codeabschnitte eingefügt (z.B. #include ) oder ausgelassen werden:
+'#' im Code sind Anweisungen für den sogenannten Präprozessor. **Dieses Programm durchläuft den Code bevor er überhaupt kompiliert wird.** So können z.B. Codeabschnitte eingefügt (z.B. #include ) oder ausgelassen werden:
 
 #define USE_THIS_CODE <br>
 #ifdef (USE_THIS_CODE) <br>
