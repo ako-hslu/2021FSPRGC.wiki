@@ -1,4 +1,4 @@
-## Scope of a Variable
+![scope example](https://github.com/ako-hslu/2021FSPRGC/blob/main/50_WikiImages/scopeExample.PNG)## Scope of a Variable
 
 Das Scope beschreibt die Sichtbarkeit der Variable, bzw. für welche Unterteile diese definiert sind. Falls sie auf dem obersten Level definiert worden sind, sind sie auch in allen Unterteilen abruf- und veränderbar. 
 
