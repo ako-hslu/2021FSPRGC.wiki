@@ -8,7 +8,7 @@ Beispiel:
 
 int main()<br>
 {<br>
-  int i = 0;<br>
+>   int i = 0;<br>
   if( i == 0 ) <br>
   {<br>
     int j = 1;<br>
