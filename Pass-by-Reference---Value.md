@@ -9,6 +9,9 @@ So wird der Wert der Variablen kopiert und eine neue, unabhängige Variable erst
 So wird nichts kopiert, sondern der originale Speicherplatz wird weiterverwendet und auch überschrieben. Aufrufen mit:
 
 int &r = n;
-int& r = n; 
+
+int& r = n;
+
 int & r = n;
+
 (alle gleichwertig)
