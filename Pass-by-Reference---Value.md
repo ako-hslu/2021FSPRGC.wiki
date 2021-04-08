@@ -13,6 +13,7 @@ So wird nichts kopiert, sondern der originale Speicherplatz wird weiterverwendet
 void ComputeCircleArea(float radius, float *area);
 
 // function implementation
+
 void ComputeCircleArea(float radius, float *area){
 	*area = radius*radius*3.1415926535;
 }
