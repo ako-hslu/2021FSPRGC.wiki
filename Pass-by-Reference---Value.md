@@ -9,7 +9,8 @@ So wird der Wert der Variablen kopiert und eine neue, unabhängige Variable erst
 So wird nichts kopiert, sondern der originale Speicherplatz wird weiterverwendet und auch überschrieben. Somit können zum Beispiel mehrere Werte aus einem Unterprogramm ausgegeben werden.
 
 ### Aufruf
-// function declaration!
+// function declaration
+
 void ComputeCircleArea(float radius, float *area);
 
 // function implementation
