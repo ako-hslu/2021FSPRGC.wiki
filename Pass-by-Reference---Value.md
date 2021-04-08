@@ -16,5 +16,5 @@ void ComputeCircleArea(float radius, float *area);
 // function implementation
 
 void ComputeCircleArea(float radius, float *area){
-	*area = radius*radius*3.1415926535;
+	*area = radius * radius * 3.1415926535;
 }
