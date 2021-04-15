@@ -2,7 +2,7 @@
 
 ## Formatierungen:
 Hier findest du eine Anleitung welche Formatierungen im Wiki genutzt werden können:
-[Working with advanced formatting](https://docs.github.com/en/github/writing-on-github/working-with-advanced-formatting)
+[Writing on GitHub](https://docs.github.com/en/github/writing-on-github)
 
 ## Tipps & Tricks:
 ### PDF direkt über Kommandozeile öffnen
