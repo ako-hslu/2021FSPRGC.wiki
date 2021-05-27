@@ -1,3 +1,5 @@
+# Daten auf Stream schreiben
+
 ## fwrite
 Write block of data to stream.
 Writes an array of count elements, each one with a size of size bytes, from the block of memory pointed by ptr to the current position in the stream.
@@ -102,6 +104,8 @@ int main ()
    return 0;
 }
 ```
+# Daten aus Stream lesen
+
 ## fread
 Read block of data from stream
 Reads an array of count elements, each one with a size of size bytes, from the stream and stores them in the block of memory specified by ptr.
