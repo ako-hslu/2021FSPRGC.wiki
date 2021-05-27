@@ -23,7 +23,22 @@ void ComputeCircleArea(float radius, float *area){
 Wann macht es Sinn `pass by reference` oder `pass by value` zu einzusetzen?
 
 ### Pass by Reference
-Wenn die Variable verändert werden soll, muss die Referenz mitgegeben werden
+Wenn die Variable verändert werden soll, muss die Referenz mitgegeben werden. Es macht auch bei grossen Variablen (grosse Arrays) Sinn die Referenz mitzugeben, anstatt das gesamte Array zu kopieren.
 
 ### Pass by Value
-Wenn die Variable 
+Normalzustand.
+
+```
+int main {
+
+int test = 0;
+test = testFunction(test);
+
+}
+
+int testFunction {
+
+return test
+}
+```
+
