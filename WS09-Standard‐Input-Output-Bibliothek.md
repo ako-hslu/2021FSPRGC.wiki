@@ -77,3 +77,28 @@ int main ()
   return 0;
 }
 ```
+## fputs
+Writes the C string pointed by str to the stream.
+
+The function begins copying from the address specified (str) until it reaches the terminating null character ('\0'). This terminating null-character is not copied to the stream.
+
+Notice that fputs not only differs from puts in that the destination stream can be specified, but also fputs does not write additional characters, while puts appends a newline character at the end automatically.
+
+**Beispiel:**
+```
+/* fputs example */
+#include <stdio.h>
+
+int main ()
+{
+   FILE * pFile;
+   char sentence [256];
+
+   printf ("Enter sentence to append: ");
+   fgets (sentence,256,stdin);
+   pFile = fopen ("mylog.txt","a");
+   fputs (sentence,pFile);
+   fclose (pFile);
+   return 0;
+}
+```
