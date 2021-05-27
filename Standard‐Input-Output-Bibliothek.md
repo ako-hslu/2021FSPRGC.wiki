@@ -50,6 +50,30 @@ Name 1 [John      ]
 Name 2 [Jean-Franc] 
 Name 3 [Yoko      ]
 ```
+## fputc
+Write character to stream
+Writes a character to the stream and advances the position indicator.
 
+The character is written at the position indicated by the internal position indicator of the stream, which is then automatically advanced by one.
 
+**Beispiel:**
+```
+/* fputc example: alphabet writer */
+#include <stdio.h>
 
+int main ()
+{
+  FILE * pFile;
+  char c;
+
+  pFile = fopen ("alphabet.txt","w");
+  if (pFile!=NULL) {
+
+    for (c = 'A' ; c <= 'Z' ; c++)
+      fputc ( c , pFile );
+
+    fclose (pFile);
+  }
+  return 0;
+}
+```
