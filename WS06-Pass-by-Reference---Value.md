@@ -28,17 +28,21 @@ Wenn die Variable verändert werden soll, muss die Referenz mitgegeben werden. E
 ### Pass by Value
 Normalzustand.
 
+Folgender Code beschreibt mithilfe von Pass by Value die Funktionsweise von Pass by Reference zeigt.
+Im Main wird die Variable `test` erzeugt. Diese wird mit der Funktion `testFunction` bearbeitet (* 10 gerechnet).
 ```
+int testFunction (int x);
+
 int main {
 
-int test = 0;
-test = testFunction(test);
-
+    int test = 5;
+    test = testFunction(test);
 }
 
-int testFunction {
-
-return test
+int testFunction (int x){
+    
+    x = x*10;
+    return x;
 }
 ```
 
