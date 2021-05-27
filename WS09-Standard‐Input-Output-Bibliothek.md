@@ -170,5 +170,55 @@ int main()
    return 0;
 }
 ```
+## fgetc
+Get character from stream
+Returns the character currently pointed by the internal file position indicator of the specified stream. The internal file position indicator is then advanced to the next character.
 
+**Beispiel:**
+```
+/* fgetc example: money counter */
+#include <stdio.h>
+int main ()
+{
+  FILE * pFile;
+  int c;
+  int n = 0;
+  pFile=fopen ("myfile.txt","r");
+  if (pFile==NULL) perror ("Error opening file");
+  else
+  {
+    do {
+      c = fgetc (pFile);
+      if (c == '$') n++;
+    } while (c != EOF);
+    fclose (pFile);
+    printf ("The file contains %d dollar sign characters ($).\n",n);
+  }
+  return 0;
+}
+```
+## fscanf
+Read formatted data from stream
+Reads data from the stream and stores them according to the parameter format into the locations pointed by the additional arguments.
 
+**Beispiel:**
+```
+/* fscanf example */
+#include <stdio.h>
+
+int main ()
+{
+  char str [80];
+  float f;
+  FILE * pFile;
+
+  pFile = fopen ("myfile.txt","w+");
+  fprintf (pFile, "%f %s", 3.1416, "PI");
+  rewind (pFile);
+  fscanf (pFile, "%f", &f);
+  fscanf (pFile, "%s", str);
+  fclose (pFile);
+  printf ("I have read: %f and %s \n",f,str);
+  return 0;
+}
+```
