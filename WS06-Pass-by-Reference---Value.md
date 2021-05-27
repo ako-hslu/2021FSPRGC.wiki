@@ -11,6 +11,7 @@ So wird der Wert der Variablen kopiert und im Memory an eine neue, unabhängige 
 So wird nichts kopiert, sondern der originale Speicherplatz wird weiterverwendet und auch überschrieben. Somit können zum Beispiel mehrere Werte aus einer Funktion ausgegeben werden.
 
 ### Aufruf
+```
 // function declaration
 
 void ComputeCircleArea(float radius, float *area);
@@ -20,7 +21,7 @@ void ComputeCircleArea(float radius, float *area);
 void ComputeCircleArea(float radius, float *area){
 	*area = radius * radius * 3.1415926535;
 }
-
+```
 ## Wann was verwenden
 Wann macht es Sinn `pass by reference` oder `pass by value` zu einzusetzen?
 
