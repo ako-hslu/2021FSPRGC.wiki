@@ -33,6 +33,7 @@ Normalzustand.
 
 Folgender Code beschreibt mithilfe von Pass by Value die Funktionsweise von Pass by Reference zeigt.
 Im Main wird die Variable `test` erzeugt. Diese wird mit der Funktion `testFunction` bearbeitet (* 10 gerechnet).
+Verglichen mit dem Code gezeigt unter "Aufruf" (Pass by Reference), wird klar, dass die Version mit Pass by Reference deutlich weniger Stack-Memory (RAM) beansprucht als der unten gezeigte Code mit Pass by Value.
 ```
 int testFunction (int x);
 
